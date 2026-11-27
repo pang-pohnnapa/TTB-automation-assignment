@@ -1,0 +1,9 @@
+results/
+output.xml
+log.html
+report.html
+*.png
+__pycache__/
+.pytest_cache/
+.venv/
+04_mobile_minimal_todo/app/*.apk
